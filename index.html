@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: grid;
+            grid-template-columns: 3fr 9fr;
+            grid-template-rows: 1fr 100fr;
+            margin: 0;
+            gap: 10px;
+            background-color: black;
+        }
+
+        .top {
+            background-color: black;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            font-family: sans-serif;
+            grid-column: 1/3;
+            grid-row: 1/2;
+            height: 80px;
+        }
+
+        .search {
+            background-color: gray;
+            color: rgb(237, 235, 235);
+            padding: 10px 20px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            margin-top: 20px;
+        }
+
+
+
+        .top-left {
+            left: 0;
+        }
+
+        .top-right {
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-between;
+
+        }
+
+        .cont-2 {
+            background-color: rgb(92, 91, 91);
+            padding: 20px;
+            grid-row: 2/3;
+            grid-column: 1/2;
+            border-radius: 10px;
+            max-height: 100vh;
+        }
+
+        .top-of-cont-2 {
+            display: flex;
+            justify-content: space-between;
+            color: white;
+            font-weight: 600;
+        }
+
+        .cont-box-1 {
+            background-color: gray;
+            padding: 10px;
+            padding-top: 1px;
+            color: white;
+            border-radius: 10px;
+        }
+
+        .cont-box-1 p {
+            font-size: smaller;
+        }
+
+        .hovers-1 {
+            background-color: white;
+            color: black;
+            font-weight: 700;
+            padding: 7px;
+            border-radius: 20px;
+        }
+
+        .cont-box-2 {
+            margin-top: 20px;
+            background-color: gray;
+            padding: 10px;
+            padding-top: 1px;
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 100px;
+        }
+
+        .cont-box-2 p {
+            font-size: smaller;
+        }
+
+        .span-of-cont-2 {
+            color: white;
+            line-height: 30px;
+        }
+
+        .cont-3 {
+            max-height: 100vh;
+        }
+
+        .cont-3 {
+            color: white;
+            background-color: rgb(92, 91, 91);
+            padding: 20px;
+            border-radius: 10px;
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+        }
+
+        .head-1 {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .popular {
+            display: flex;
+            gap: 20px;
+        }
+
+        .artists {
+            display: flex;
+            justify-content: space-between;
+
+        }
+
+        .srtists span {
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="top">
+        <div class="left-of-top"> <img src="spotifys-logo.webp" width="30px"
+                style="border-radius: 50%;margin-right: 20px;margin-left: 10px;"><img src="home-spotofy.webp"
+                width="30px" style="border-radius: 50%;margin-right: 20px;"><input type="text"
+                placeholder="Что хочешь включить?" class="search">
+        </div>
+        <div class="top-right">
+            <span style="margin-right: 10px;">Premium</span><span style="margin-right: 10px;">Cправка
+                Скачать</span><span style="margin-right: 10px;">Установить
+                приложение</span><span style="margin-right: 10px;">Зарегестрироваться</span><span
+                style="margin-right: 10px;background-color: white;color: black;padding:5px;border-radius: 20px;">Войти</span>
+        </div>
+    </div>
+
+
+    <div class="cont-2">
+        <div class="top-of-cont-2">
+            <h2>Моя медиатека</h2> <span style="font-weight: 600;margin-top: 25px;">+</span>
+        </div>
+        <div class="cont-box-1">
+            <h4>Создай свой плейлист</h4>
+            <p>Это совсем не сложно</p><span class="hovers-1">Создать плейлист</span>
+
+        </div>
+        <div class="cont-box-2">
+            <h4>Подпишись на интересные подсказки</h4>
+            <p>Ты будешь узнавать о новых выпусках</p><span class="hovers-1">Обзор</span>
+        </div>
+        <div class="span-of-cont-2">
+            <span>Юридические информации</span>
+            <span>Центр безопасности и конфеденциальности</span>
+            <span>Политика конфеденциальности</span>
+            <span>О рекламе Специальные возможности</span>
+            <span>Файлы Cookies</span>
+        </div>
+        <bottom class="lang"
+            style="margin-top: 20px;background-color:  rgb(92, 91, 91);color: white;  border: 2px solid white; padding: 3px;border-radius: 20px;">
+            <img src="world-spotify.webp" width="20px" style="border-radius: 50%;margin-top: 20px;"><span>Русский</span>
+        </bottom>
+    </div>
+    <div class="cont-3">
+        <div class="top-of-3">
+            <div class="head-1">
+                <h2>Популярные треки</h2><span
+                    style="margin-top: 25px;margin-left: 650px;color: rgb(216, 215, 215);font-weight: 600;">Показать
+                    все</span><br>
+            </div>
+            <div class="popular">
+                <div class="img-and-authors"> <img src="KETPE.jpg"><span>KETPE</span><BR><SPAN>Dasdinlovee</div>
+                <div class="img-and-authors"> <img src="two-sptf.jpg" width="212px"
+                        height="207px"><span>Algabas</span><br><span>De Lacure</span></div>
+                <div class="img-and-authors"><img src="mondagemjpg.jpg" width="212px"
+                        height="207px"><span>MONTAGEM</span><br><SPAN>cape,JXNDRO,Sayfalse</SPAN></div>
+
+                <div class="img-and-authors"> <img src="iyaiyajpg.jpg" width="212px" height="207px"><span>IYA
+                        IYA</span><br><SPAN>Ninety One</SPAN>
+                </div>
+                <div class="img-and-authors"> <img src="karabalajpg.jpg" width="212px" height="207px"><span>Sugar On
+                        My Tongue</span><br><span>Tyler,The Creator</span></div>
+            </div>
+        </div>
+        <div class="bottom-of-3">
+            <div class="head-1">
+                <h2>Популярные исполнители</h2><span
+                    style="margin-top: 25px;margin-left: 500px;color: rgb(216, 215, 215);font-weight: 600;">Показать
+                    все</span>
+            </div><br>
+            <div class="artists">
+                <div class="img-and-artists"> <img src="weekendjpg.jpg" style="border-radius: 50%;"><span
+                        style="margin-left: 10px;">The
+                        Weeknd</span></div>
+                <div class="img-and-artists-2"> <img src="jah.jpg" style="border-radius: 50%;"><span
+                        style="margin-left: 10px;">Jah Khalib</span>
+                </div>
+                <div class="img-and-artists-3"><img src="bakrjpg.jpg" style="border-radius: 50%;"><span
+                        style="margin-left: 10px;">Bakr</span>
+                </div>
+                <div class="img-and-artists-4"> <img src="ledygagajpg.jpg"
+                        style="border-radius: 50%;margin-left: 10px;"><span style="margin-left: 10px;">Lady
+                        Gaga</span></div>
+                <div class="img-and-artists-5"> <img src="billyejpg.jpg" style="border-radius: 50%;"><span
+                        style="margin-left: 10px;">Billie
+                        Eilish</span></div>
+            </div>
+        </div>
+
+        <img src="">
+        <!-- it is the arrow-right -->
+
+    </div>
+</body>
+
+</html>
